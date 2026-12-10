@@ -1,0 +1,11 @@
+name: GitHub OutPut
+on: push
+jobs:
+  share:
+    runs-on: ubuntu-latest
+    steps:
+      - id: set1st
+        run: echo "kye1=Ok" >> "${GITHUB_OUTPUT}"
+      - env:
+          RESULT: ${{steps.set1st.outputs.kye1}}
+        run: echo "${RESULT}"
