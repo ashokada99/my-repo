@@ -1,5 +1,7 @@
 name: Parallel jobs
-on: push
+on:
+  push:
+    branches: main
 jobs:
   first:
     runs-on: ubuntu-latest
