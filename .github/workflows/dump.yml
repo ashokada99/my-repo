@@ -1,4 +1,4 @@
-name: Dump
+name: Dump2
 on: push
 jobs:
   debug:
